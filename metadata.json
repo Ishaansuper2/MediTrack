@@ -1,0 +1,6 @@
+{
+  "name": "MediTracker",
+  "description": "Integrated healthcare marketplace connecting nearby verified pharmacies, AI prescription scanning, price comparison, and online medicine ordering.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
